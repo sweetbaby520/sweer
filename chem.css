@@ -1,0 +1,629 @@
+          * {
+              margin: 0;
+              padding: 0;
+          }
+
+          li {
+              list-style: none;
+          }
+
+          a {
+              text-decoration: none;
+          }
+          #headpath {
+              width: 100%;
+              height: 50px;
+              text-align: center;
+              line-height: 50px;
+              background-color: aquamarine;
+          }
+
+          .yanz {
+              width: 40%;
+              margin: 30px auto;
+              display: block;
+          }
+
+          .yanz tr td.textc {
+              text-align: right;
+              height: 30px;
+              font-size: larger;
+          }
+
+          .yanz tr td input {
+              width: 10cm;
+              height: 1cm;
+          }
+
+          .yaopg,
+          .youj {
+              width: 80% !important;
+              height: auto;
+              margin: 0px auto !important;
+              border-collapse: collapse;
+          }
+
+          .yaopg1,
+          .youj1 {
+              width: 80% !important;
+              height: auto;
+              margin: 0px auto !important;
+              border-collapse: collapse;
+              display: none;
+          }
+
+          .yaopg th,
+          .youj th {
+              border: solid 1px black;
+          }
+
+          .yaopg tr td,
+          .youj tr td {
+              width: 100px;
+              border: solid 1px black;
+              text-align: center;
+          }
+
+          .nexty {
+              width: 80%;
+              height: auto;
+              margin: 20px auto;
+              border-collapse: collapse;
+              /* display: block; */
+          }
+
+          .nexty1 {
+              width: 80%;
+              height: auto;
+              margin: 0px auto;
+              border-collapse: collapse;
+              display: none;
+          }
+
+          .nexty tr td {
+              width: 50px;
+              border: solid 1px black;
+              text-align: center;
+              height: auto;
+          }
+
+          .nexty tr td input {
+              width: 99%;
+              height: 0.7cm;
+          }
+
+          .nexty tr td select {
+              width: 99%;
+              height: 0.7cm;
+          }
+
+          .xinj {
+              width: 4cm;
+              height: 1cm;
+          }
+
+          .yejiao {
+              width: 100%;
+              height: 2cm;
+              text-align: center;
+              line-height: 2cm;
+              font-size: x-large;
+              background-color: aqua;
+              margin: 30px auto;
+              margin-bottom: 0 !important;
+          }
+
+          .xianshib {
+              width: 70%;
+              height: auto;
+              margin: 20px auto;
+              text-align: center;
+          }
+
+          .xianshib1 {
+              width: 70%;
+              height: auto;
+              margin: 20px auto;
+              text-align: center;
+              /* visibility: hidden; */
+              display: none;
+          }
+
+          .xianshib button {
+              width: 4cm;
+              height: 1cm;
+              margin: 10px;
+          }
+
+          .AH01 {
+              display: none;
+          }
+
+          #remo {
+              width: 40%;
+              margin: 20px auto;
+              border-collapse: collapse;
+              height: auto;
+              /* visibility: hidden; */
+          }
+
+          #remo1 {
+              width: 40%;
+              margin: 20px auto;
+              border-collapse: collapse;
+              height: auto;
+              display: none;
+          }
+
+          #remo tr td {
+              text-align: center;
+              width: 100px;
+              height: 1cm;
+              border: solid 1px red;
+          }
+
+          #remo tr td button {
+              width: 170px;
+              height: 30px;
+              background-color: rgb(255, 0, 25);
+              border: none;
+          }
+
+          .mnbjingbao {
+              border: none;
+          }
+
+          .wujic,
+          .youjic {
+              text-align: center;
+              height: 1;
+              width: 57%;
+              margin: 0 auto;
+              display: none;
+          }
+
+          .wujic1,
+          .youjic1 {
+              text-align: center;
+              height: 30px;
+              line-height: 30px;
+              border-left: solid 1px black;
+              border-right: solid 1px black;
+              width: 80%;
+              margin: 0 auto;
+              background-color: chartreuse;
+              display: block;
+          }
+
+          .wujic1 {
+              border-top: solid 1px black;
+              background-color: rgb(234, 255, 0) !important;
+          }
+
+          .konzcd {
+              width: 80%;
+              margin: 0 auto;
+              overflow: hidden;
+              height: 40px;
+              /* display: none; */
+          }
+
+          .konzcd1 {
+              width: 80%;
+              margin: 0 auto;
+              overflow: hidden;
+              height: 40px;
+              display: block;
+          }
+
+          .konzcd li {
+              float: left;
+              padding-left: 90px;
+              padding-right: 90px;
+              line-height: 40px;
+              text-align: center;
+          }
+
+          .konzcd li:hover {
+              background-color: floralwhite;
+          }
+
+          .xianshib2 {
+              width: 100%;
+              height: auto;
+              background-color: deeppink;
+              display: block;
+          }
+
+          .xianshib2s {
+              width: 100%;
+              height: auto;
+              background-color: deeppink;
+              display: none;
+          }
+
+          /* 管理员手册用css表 */
+          .yetou12 {
+              width: 100%;
+              height: 40px;
+              text-align: center;
+              line-height: 40px;
+              background-color: coral;
+          }
+
+          .guanlib {
+              width: 60%;
+              margin: 0 auto;
+              border-collapse: collapse;
+          }
+
+          .guanlib th {
+              border: solid 1px rgb(255, 0, 0);
+              background-color: greenyellow;
+          }
+
+          .hangc tr td {
+              text-align: center;
+              border: solid 1px red;
+              height: 40px;
+          }
+
+          .aniunm1 {
+              background-color: deeppink;
+              border: none;
+              height: 30px;
+              width: 100px;
+          }
+
+          .hangc tr td.tdnamed {
+              width: 140px;
+          }
+
+          .inputgf {
+              width: 300px;
+              height: 25px;
+          }
+
+          .newmangert {
+              width: 70%;
+              margin: 40px auto;
+              border-collapse: collapse;
+          }
+
+          .newmangert tr td {
+              border: solid black 1.3px;
+              text-align: center;
+              width: 260px;
+          }
+
+          .newmangert tr td.hang02 {
+              height: 50px;
+          }
+
+          .newmangert tr td.hang02 input,
+          .newmangert tr td.hang02 select {
+              height: 20px;
+              width: 200px;
+          }
+
+          .tittles {
+              text-align: center;
+          }
+
+          /* 药物监管手册用css */
+          #miaogl {
+              width: 100%;
+              height: 40px;
+              text-align: center;
+              line-height: 40px;
+              background-color: rgb(226, 255, 80);
+          }
+
+          .yaouc {
+              width: 60%;
+              margin: 10px auto;
+          }
+
+          .yaouc tr td.tittle1 {
+              text-align: center;
+              background-color: rgb(255, 0, 0);
+              height: 50px;
+              color: white;
+              line-height: 50px;
+          }
+
+          .yaouc tr td button {
+              text-align: center;
+              border: none;
+              background-color: aqua;
+              width: 5cm;
+              height: 2cm;
+          }
+
+          .yaouc tr td {
+              text-align: center;
+              height: 3cm;
+          }
+
+          .yaouc tr {
+              margin-top: 20px;
+          }
+
+          .qufx {
+              background-color: black;
+              height: 5px;
+          }
+
+          .showert {
+              text-align: center;
+              font-size: larger;
+              width: 80%;
+              margin: 0 auto;
+          }
+
+          .show2 {
+              width: 50%;
+              margin: 0 auto;
+              height: auto;
+              display: none;
+          }
+
+          .show2 li {
+              width: 100%;
+              /* background-color: aqua; */
+              text-align: left;
+              color: red;
+              font-size: larger;
+          }
+
+          .show2 ol li {
+              /* list-style: circle; */
+              list-style-type: decimal;
+              text-align: left;
+              color: black !important;
+              font-size: smaller;
+          }
+
+          .weibu {
+              width: 100%;
+              height: 60px;
+              text-align: center;
+              line-height: 60px;
+              background-color: rgb(0, 0, 0);
+              color: whitesmoke;
+              font-size: larger;
+          }
+
+          /* 实验器材管理页面css样式表 */
+          .HEAD4 {
+              width: 100%;
+              height: 40px;
+              line-height: 40px;
+              text-align: center;
+              background-color: rgb(0, 0, 0);
+              color: white;
+          }
+
+          #caidanmenu {
+              width: 40%;
+              margin: 20px auto;
+              border-collapse: collapse;
+          }
+
+          #caidanmenu tr td {
+              text-align: center;
+              border: solid rgb(255, 0, 0) 1.5px;
+              height: 40px;
+              line-height: 40px;
+          }
+
+          #caidanmenu tr td button {
+              width: 200px;
+              height: 30px;
+              border: none;
+              background-color: cyan;
+          }
+
+          #caidanmenu tr td.caidantittle {
+              background-color: coral;
+          }
+
+          #qicaiguanli2 {
+              display: none;
+          }
+
+          #qicaiguanli {
+              width: 50%;
+              border-collapse: collapse;
+              margin: 0 auto;
+              display: block;
+              display: table;
+          }
+
+          #qicaiguanli2 tr td {
+              height: 40px;
+              text-align: center;
+              border: solid black 1px;
+              width: 190px;
+          }
+
+          #qicaiguanli tr td {
+              height: 40px;
+              text-align: center;
+              border: solid black 1px;
+              width: 190px;
+          }
+
+          #qicaiguanli2 tr td select {
+              width: 170px;
+              height: 30px;
+          }
+
+          #qicaiguanli tr td select {
+              width: 170px;
+              height: 30px;
+          }
+
+          #qicaiguanli2 tr td.qicailieb {
+              background-color: chartreuse;
+          }
+
+          #qicaiguanli tr td.qicailieb {
+              background-color: chartreuse;
+          }
+
+          #qicaiguanli2 tr td.category-title {
+              background-color: aqua;
+          }
+
+          #qicaiguanli tr td.category-title {
+              background-color: aqua;
+          }
+
+          .qicailingqu {
+              width: 50%;
+              margin: 30px auto;
+              border-collapse: collapse;
+              display: none;
+          }
+
+          .qicailingqu1 {
+              width: 50%;
+              margin: 30px auto;
+              border-collapse: collapse;
+              display: block;
+              display: table;
+          }
+
+          .qicailingqu tr td {
+              width: 160px;
+              height: 50px;
+              text-align: center;
+              border: solid black 2px;
+          }
+
+          .qicailingqu1 tr td {
+              width: 160px;
+              height: 50px;
+              text-align: center;
+              border: solid black 2px;
+          }
+
+          .qicailingqu tr td select {
+              width: 190px;
+              height: 40px;
+          }
+
+          .qicailingqu1 tr td select {
+              width: 190px;
+              height: 40px;
+          }
+
+          .qicailingqu tr td button {
+              width: 150px;
+              border: none;
+              height: 40px;
+              background-color: rgb(255, 242, 0);
+          }
+
+          .qicailingqu1 tr td button {
+              width: 150px;
+              border: none;
+              height: 40px;
+              background-color: rgb(255, 242, 0);
+          }
+
+          .Alnzi {
+              width: 50%;
+              margin: 0 auto;
+              border-collapse: collapse;
+              display: none;
+          }
+          .Blnzi{
+              width: 50%;
+              margin: 0 auto;
+              border-collapse: collapse;
+              display: none;
+          }
+          .Clnzi{
+            width: 50%;
+              margin: 0 auto;
+              border-collapse: collapse;
+              display: none;
+          }
+          .smallbox{
+             width: 50%;
+              margin: 0 auto;
+              border-collapse: collapse;
+              display: none;
+          }
+          .smallbox1{
+            width: 50%;
+              margin: 0 auto;
+              border-collapse: collapse;
+              display: block;
+              display: table;
+          }
+          .Blnzi1{
+              width: 50%;
+              margin: 0 auto;
+              border-collapse: collapse;
+              display: block;
+              display: table;
+          }
+          .Clnzi1{
+              width: 50%;
+              margin: 0 auto;
+              border-collapse: collapse;
+              display: block;
+              display: table;
+          }
+          .Alnzi1{
+              width: 50%;
+              margin: 0 auto;
+              border-collapse: collapse;
+              display: block;
+              display: table;
+          }
+          .Alnzi tr td,.Blnzi tr td,.Clnzi tr td,.smallbox tr td{
+              text-align: center;
+              border: solid black 1px;
+              width: 200px;
+              height: 50px;
+          }
+          .Alnzi1 tr td,.Blnzi1 tr td,.Clnzi1 tr td,.smallbox1 tr td {
+              text-align: center;
+              border: solid black 1px;
+              width: 200px;
+              height: 50px;
+          }
+          .Alnzi tr td select,
+          .Alnzi tr td input,.Blnzi tr td select,.Blnzi tr td input,.Clnzi tr td input,.Clnzi tr td select,
+          .smallbox tr td input,.smallbox tr td select {
+              width: 210px;
+              height: 40px;
+          }
+          .Alnzi1 tr td select,
+          .Alnzi1 tr td input,.Blnzi1 tr td select,.Blnzi1 tr td input,.Clnzi1 tr td input,.Clnzi1 tr td select,
+          .smallbox1 tr td input,.smallbox1 tr td select{
+              width: 210px;
+              height: 40px;
+          }
+          .Alnzi tr td button.tijaio2,.Blnzi tr td button.tijiao3,.Clnzi tr td button.tijaio2_c
+          ,.smallbox tr td button.smalltijiao {
+              width: 200px;
+              border: none;
+              background-color: rgb(102, 255, 0);
+              height: 30px;
+          }
+          .Alnzi1 tr td button.tijaio2,.Blnzi1 tr td button.tijiao3,.Clnzi1 tr td button.tijaio2_c,
+          .smallbox1 tr td button.smalltijiao{
+              width: 200px;
+              border: none;
+              background-color: rgb(102, 255, 0);
+              height: 30px;
+          }
+          #shows12{
+            width: 80%;
+            margin: 30px auto;
+          }

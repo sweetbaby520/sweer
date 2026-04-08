@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小喵的化学管理系统</title>
+    <link rel="stylesheet" href="./cssandjs/chem.css">
+</head>
+<body>
+    <div id="headpath">❤你好，欢迎来到喵喵的化学实验室开发者管理系统❤</div>
+    <table class="yanz">
+        <tr>
+            <td class="textc">管理员账号：</td>
+            <td><input type="text" id="zhangh"></td>
+        </tr>
+        <tr>
+            <td class="textc">登录密码：</td>
+            <td><input type="password" id="mim"></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;"><button style="width: 3cm;height: 0.8cm;background-color: cyan;border: none;"
+                    class="queran">登录</button></td>
+        </tr>
+    </table>
+    <div class="xianshib2s">
+        <ul class="konzcd">
+            <li><a href="./shiyanqic.html">实验器材管理</a></li>
+            <li><a href="./guaunliyname.html">实验室管理员名单</a></li>
+            <li><a href="#">实验人员账号管理</a></li>
+            <li><a href="./yaopjiangsc.html">药品监管手册</a></li>
+        </ul>
+    </div>
+    <div class="xianshib1">
+        <button>隐藏无机、单质内容</button>
+        <button>显示无机、单质内容</button><br>
+        <button>隐藏有机内容</button>
+        <button>显示有机内容</button><br>
+        <button class="mnbjingbao" style="background-color: red;">启动危险药物泄露警报</button>
+        <button class="mnbjingbao" style="background-color: greenyellow;">解除警报</button>
+        <button class="mnbjingbao" style="background-color: gold;">复位</button>
+    </div>
+    <div class="wujic">单质化学、无机药品</div>
+    <table class="yaopg1">
+        <tr style="background-color: aqua;">
+            <td>名称</td>
+            <td>化学式</td>
+            <td>原子序数/相对分子质量</td>
+            <td>危险等级</td>
+            <td>选择（全选）<input type="checkbox" id="quanbu"></td>
+        </tr>
+        <tr>
+            <td>氢气</td>
+            <td>H₂</td>
+            <td>1</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>氧气</td>
+            <td>O₂</td>
+            <td>8</td>
+            <td>助燃</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>氮气</td>
+            <td>N₂</td>
+            <td>7</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>氯气</td>
+            <td>Cl₂</td>
+            <td>17</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>氦气</td>
+            <td>He</td>
+            <td>2</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>氖气</td>
+            <td>Ne</td>
+            <td>10</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>氩气</td>
+            <td>Ar</td>
+            <td>18</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>碳</td>
+            <td>C</td>
+            <td>6</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>硫</td>
+            <td>S</td>
+            <td>16</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>碘</td>
+            <td>I₂</td>
+            <td>53</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>溴</td>
+            <td>Br₂</td>
+            <td>35</td>
+            <td>有毒腐蚀性</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>钠</td>
+            <td>Na</td>
+            <td>11</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>镁</td>
+            <td>Mg</td>
+            <td>12</td>
+            <td>易燃金属</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>钾</td>
+            <td>K</td>
+            <td>19</td>
+            <td>遇水爆炸</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>钙</td>
+            <td>Ca</td>
+            <td>20</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>铁</td>
+            <td>Fe</td>
+            <td>26</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>铜</td>
+            <td>Cu</td>
+            <td>29</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>锌</td>
+            <td>Zn</td>
+            <td>30</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>铝</td>
+            <td>Al</td>
+            <td>13</td>
+            <td>易燃粉末</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>银</td>
+            <td>Ag</td>
+            <td>47</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>金</td>
+            <td>Au</td>
+            <td>79</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>硫酸</td>
+            <td>H₂SO₄</td>
+            <td>98</td>
+            <td>强腐蚀性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>盐酸</td>
+            <td>HCl</td>
+            <td>36.5</td>
+            <td>腐蚀性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>硝酸</td>
+            <td>HNO₃</td>
+            <td>63</td>
+            <td>强氧化性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>磷酸</td>
+            <td>H₃PO₄</td>
+            <td>98</td>
+            <td>腐蚀性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>碳酸</td>
+            <td>H₂CO₃</td>
+            <td>62</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氢氧化钠</td>
+            <td>NaOH</td>
+            <td>40</td>
+            <td>强腐蚀性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氢氧化钾</td>
+            <td>KOH</td>
+            <td>56</td>
+            <td>强腐蚀性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氢氧化钙</td>
+            <td>Ca(OH)₂</td>
+            <td>74</td>
+            <td>腐蚀性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氨水</td>
+            <td>NH₃·H₂O</td>
+            <td>35</td>
+            <td>刺激性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氯化钠</td>
+            <td>NaCl</td>
+            <td>58.5</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>碳酸钠</td>
+            <td>Na₂CO₃</td>
+            <td>106</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>碳酸氢钠</td>
+            <td>NaHCO₃</td>
+            <td>84</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>硫酸铜</td>
+            <td>CuSO₄</td>
+            <td>160</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氯化铁</td>
+            <td>FeCl₃</td>
+            <td>162.5</td>
+            <td>腐蚀性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>硝酸银</td>
+            <td>AgNO₃</td>
+            <td>170</td>
+            <td>腐蚀性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>高锰酸钾</td>
+            <td>KMnO₄</td>
+            <td>158</td>
+            <td>强氧化性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氯化钾</td>
+            <td>KCl</td>
+            <td>74.5</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>硫酸钠</td>
+            <td>Na₂SO₄</td>
+            <td>142</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氧化钙</td>
+            <td>CaO</td>
+            <td>56</td>
+            <td>遇水放热</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氧化铁</td>
+            <td>Fe₂O₃</td>
+            <td>160</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>氟气</td>
+            <td>F₂</td>
+            <td>38</td>
+            <td>剧毒强氧化</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>白磷</td>
+            <td>P₄</td>
+            <td>124</td>
+            <td>自燃剧毒</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>红磷</td>
+            <td>P</td>
+            <td>31</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>硅</td>
+            <td>Si</td>
+            <td>28</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>锡</td>
+            <td>Sn</td>
+            <td>119</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>铅</td>
+            <td>Pb</td>
+            <td>207</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>汞</td>
+            <td>Hg</td>
+            <td>201</td>
+            <td>剧毒</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>锰</td>
+            <td>Mn</td>
+            <td>55</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>铬</td>
+            <td>Cr</td>
+            <td>52</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>镍</td>
+            <td>Ni</td>
+            <td>59</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzkg"></td>
+        </tr>
+        <tr>
+            <td>二氧化碳</td>
+            <td>CO₂</td>
+            <td>44</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>二氧化硫</td>
+            <td>SO₂</td>
+            <td>64</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+        <tr>
+            <td>过氧化氢</td>
+            <td>H₂O₂</td>
+            <td>34</td>
+            <td>强氧化性</td>
+            <td><input type="checkbox" class="xuanzwj"></td>
+        </tr>
+    </table>
+    <div class="youjic">有机药品</div>
+    <table class="youj1">
+        <tr style="background-color: aqua;">
+            <td>名称</td>
+            <td>化学式</td>
+            <td>原子序数</td>
+            <td>危险等级</td>
+            <td>选择（全选）<input type="checkbox" id="quanbu2"></td>
+        </tr>
+        <tr>
+            <td>正己烷</td>
+            <td>C₆H₁₄</td>
+            <td>86</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>环己烷</td>
+            <td>C₆H₁₂</td>
+            <td>84</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>二氯甲烷</td>
+            <td>CH₂Cl₂</td>
+            <td>85</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>三氯甲烷</td>
+            <td>CHCl₃</td>
+            <td>119.5</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>溴乙烷</td>
+            <td>C₂H₅Br</td>
+            <td>109</td>
+            <td>有毒易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>甲胺</td>
+            <td>CH₃NH₂</td>
+            <td>31</td>
+            <td>有毒易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙胺</td>
+            <td>C₂H₅NH₂</td>
+            <td>45</td>
+            <td>有毒易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>苯胺</td>
+            <td>C₆H₅NH₂</td>
+            <td>93</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>甲醇</td>
+            <td>CH₃OH</td>
+            <td>32</td>
+            <td>有毒易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙醇</td>
+            <td>C₂H₅OH</td>
+            <td>46</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙醚</td>
+            <td>C₄H₁₀O</td>
+            <td>74</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>丙酮</td>
+            <td>C₃H₆O</td>
+            <td>58</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>苯</td>
+            <td>C₆H₆</td>
+            <td>78</td>
+            <td>有毒致癌</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>甲苯</td>
+            <td>C₇H₈</td>
+            <td>92</td>
+            <td>有毒易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙酸</td>
+            <td>CH₃COOH</td>
+            <td>60</td>
+            <td>腐蚀性</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>甲醛</td>
+            <td>HCHO</td>
+            <td>30</td>
+            <td>有毒致癌</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>四氯化碳</td>
+            <td>CCl₄</td>
+            <td>154</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>葡萄糖</td>
+            <td>C₆H₁₂O₆</td>
+            <td>180</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>蔗糖</td>
+            <td>C₁₂H₂₂O₁₁</td>
+            <td>342</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>甘油</td>
+            <td>C₃H₈O₃</td>
+            <td>92</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>苯酚</td>
+            <td>C₆H₅OH</td>
+            <td>94</td>
+            <td>有毒腐蚀性</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙酸乙酯</td>
+            <td>CH₃COOC₂H₅</td>
+            <td>88</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>异丙醇</td>
+            <td>C₃H₇OH</td>
+            <td>60</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>正丁醇</td>
+            <td>C₄H₉OH</td>
+            <td>74</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙二醇</td>
+            <td>C₂H₆O₂</td>
+            <td>62</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙醛</td>
+            <td>CH₃CHO</td>
+            <td>44</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>丁酮</td>
+            <td>C₄H₈O</td>
+            <td>72</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>环己酮</td>
+            <td>C₆H₁₀O</td>
+            <td>98</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>甲酸</td>
+            <td>HCOOH</td>
+            <td>46</td>
+            <td>腐蚀性</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>草酸</td>
+            <td>H₂C₂O₄</td>
+            <td>90</td>
+            <td>有毒腐蚀性</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>柠檬酸</td>
+            <td>C₆H₈O₇</td>
+            <td>192</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>苯甲酸</td>
+            <td>C₆H₅COOH</td>
+            <td>122</td>
+            <td>刺激性</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙酸甲酯</td>
+            <td>CH₃COOCH₃</td>
+            <td>74</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙酸丁酯</td>
+            <td>CH₃COOC₄H₉</td>
+            <td>116</td>
+            <td>易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>正戊烷</td>
+            <td>C₅H₁₂</td>
+            <td>72</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>异戊烷</td>
+            <td>C₅H₁₂</td>
+            <td>72</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>新戊烷</td>
+            <td>C₅H₁₂</td>
+            <td>72</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>正庚烷</td>
+            <td>C₇H₁₆</td>
+            <td>100</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>正辛烷</td>
+            <td>C₈H₁₈</td>
+            <td>114</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙烯</td>
+            <td>C₂H₄</td>
+            <td>28</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>丙烯</td>
+            <td>C₃H₆</td>
+            <td>42</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙炔</td>
+            <td>C₂H₂</td>
+            <td>26</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>苯乙烯</td>
+            <td>C₈H₈</td>
+            <td>104</td>
+            <td>易燃有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>二甲苯</td>
+            <td>C₈H₁₀</td>
+            <td>106</td>
+            <td>易燃有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>萘</td>
+            <td>C₁₀H₈</td>
+            <td>128</td>
+            <td>易燃有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>蒽</td>
+            <td>C₁₄H₁₀</td>
+            <td>178</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>吡啶</td>
+            <td>C₅H₅N</td>
+            <td>79</td>
+            <td>有毒易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>呋喃</td>
+            <td>C₄H₄O</td>
+            <td>68</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>四氢呋喃</td>
+            <td>C₄H₈O</td>
+            <td>72</td>
+            <td>易燃易爆</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>二甲基甲酰胺</td>
+            <td>C₃H₇NO</td>
+            <td>73</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>二甲基亚砜</td>
+            <td>C₂H₆OS</td>
+            <td>78</td>
+            <td>安全</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙酸酐</td>
+            <td>C₄H₆O₃</td>
+            <td>102</td>
+            <td>腐蚀性易燃</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>乙酰氯</td>
+            <td>CH₃COCl</td>
+            <td>78.5</td>
+            <td>腐蚀性遇水反应</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+        <tr>
+            <td>氯苯</td>
+            <td>C₆H₅Cl</td>
+            <td>112.5</td>
+            <td>有毒</td>
+            <td><input type="checkbox" class="xuanzyj"></td>
+        </tr>
+    </table>
+    <table class="nexty1">
+        <th style="text-align: center;"colspan="6">新增药物</th>
+        <tr style="background-color: rgb(212, 255, 0);">
+            <td>名称</td>
+            <td>化学式</td>
+            <td>所属类型</td>
+            <td>原子序数/相对分子质量</td>
+            <td>危险等级</td>
+            <td>管理员密码</td>
+        </tr>
+        <tr>
+            <td><input type="text" id="name1"></td>
+            <td><input type="text" class="name2"></td>
+            <td>
+                <select id="leix">
+                    <option value="">选择所属类型</option>
+                    <option value="无机单质">无机单质</option>
+                    <option value="无机化合物">无机化合物</option>
+                    <option value="有机化合物">有机化合物</option>
+                </select>
+            </td>
+            <td>
+                <input type="number" class="shuzik">
+            </td>
+            <td>
+                <select id="xuanz1">
+                    <option value="">请选择危险等级</option>
+                    <option value="安全">安全</option>
+                    <option value="易燃易爆">易燃易爆</option>
+                    <option value="易燃">易燃</option>
+                    <option value="易燃金属">易燃金属</option>
+                    <option value="易燃粉末">易燃粉末</option>
+                    <option value="助燃">助燃</option>
+                    <option value="有毒">有毒</option>
+                    <option value="有毒腐蚀性">有毒腐蚀性</option>
+                    <option value="腐蚀性">腐蚀性</option>
+                    <option value="强腐蚀性">强腐蚀性</option>
+                    <option value="强氧化性">强氧化性</option>
+                    <option value="刺激性">刺激性</option>
+                    <option value="自燃">自燃</option>
+                    <option value="遇水爆炸">遇水爆炸</option>
+                    <option value="遇水放热">遇水放热</option>
+                </select>
+            </td>
+            <td><input type="password" class="mimal"></td>
+        </tr>
+        <tr>
+            <td colspan="6">
+                <button class="xinj">添加</button>
+            </td>
+        </tr>
+    </table>
+    <table id="remo1">
+        <tr>
+            <td colspan="2">药物删除操作台</td>
+        </tr>
+        <tr>
+            <td>请选择要删除的药物</td>
+            <td><button class="shanre">删除</button></td>
+        </tr>
+    </table>
+    <div class="yejiao">感谢支持！喵喵会完善的</div>
+    <script src="./cssandjs/csjs.js">
+    </script>
+</body>
+</html>

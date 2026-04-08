@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>实验器材指派</title>
+    <link rel="stylesheet" href="./cssandjs/chem.css">
+</head>
+<body>
+    <div class="HEAD4">实验器材管理与指派</div>
+    <table id="caidanmenu">
+        <tr>
+            <td colspan="2" class="caidantittle">菜单</td>
+        </tr>
+        <tr>
+            <td><button class="shiyanqicTable">实验器材列表</button></td>
+            <td><button class="shiyanqicTablerequ">实验器材领取</button></td>
+        </tr>
+        <tr>
+            <td><button class="caigouqiai">实验器材采购</button></td>
+            <td><button class="posundengji">破损情况登记</button></td>
+        </tr>
+    </table>
+    <table id="qicaiguanli2">
+        <tr>
+            <td colspan="2">实验器材管理列表</td>
+        </tr>
+        <tr>
+            <td class="qicailieb">器材</td>
+            <td class="qicailieb">总数量</td>
+        </tr>
+
+        <!-- 玻璃容器类 -->
+        <tr>
+            <td colspan="2" class="category-title">📦 玻璃容器类</td>
+        </tr>
+        <tr>
+            <td>锥形瓶</td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td>试管</td>
+            <td>280</td>
+        </tr>
+        <tr>
+            <td>烧杯</td>
+            <td>200</td>
+        </tr>
+        <tr>
+            <td>量筒</td>
+            <td>120</td>
+        </tr>
+        <tr>
+            <td>容量瓶</td>
+            <td>95</td>
+        </tr>
+        <tr>
+            <td>蒸馏烧瓶</td>
+            <td>412</td>
+        </tr>
+        <tr>
+            <td>圆底烧瓶</td>
+            <td>203</td>
+        </tr>
+        <tr>
+            <td>平底烧瓶</td>
+            <td>89</td>
+        </tr>
+        <tr>
+            <td>广口瓶</td>
+            <td>130</td>
+        </tr>
+        <tr>
+            <td>细口瓶</td>
+            <td>145</td>
+        </tr>
+        <tr>
+            <td>集气瓶</td>
+            <td>110</td>
+        </tr>
+        <tr>
+            <td>称量瓶</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>洗瓶</td>
+            <td>120</td>
+        </tr>
+
+        <!-- 测量仪器类 -->
+        <tr>
+            <td colspan="2" class="category-title">📊 测量仪器类</td>
+        </tr>
+        <tr>
+            <td>温度计</td>
+            <td>367</td>
+        </tr>
+        <tr>
+            <td>pH 计</td>
+            <td>78</td>
+        </tr>
+        <tr>
+            <td>电子天平</td>
+            <td>98</td>
+        </tr>
+        <tr>
+            <td>电导率仪</td>
+            <td>342</td>
+        </tr>
+        <tr>
+            <td>旋光仪</td>
+            <td>175</td>
+        </tr>
+        <tr>
+            <td>紫外可见分光光度计</td>
+            <td>21</td>
+        </tr>
+        <tr>
+            <td>红外光谱仪</td>
+            <td>17</td>
+        </tr>
+        <tr>
+            <td>气相色谱仪</td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>液相色谱仪</td>
+            <td>63</td>
+        </tr>
+        <tr>
+            <td>原子吸收光谱仪</td>
+            <td>29</td>
+        </tr>
+        <tr>
+            <td>质谱仪</td>
+            <td>11</td>
+        </tr>
+
+        <!-- 加热设备类 -->
+        <tr>
+            <td colspan="2" class="category-title">🔥 加热设备类</td>
+        </tr>
+        <tr>
+            <td>酒精灯</td>
+            <td>80</td>
+        </tr>
+        <tr>
+            <td>烘箱</td>
+            <td>33</td>
+        </tr>
+        <tr>
+            <td>水浴锅</td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td>电热板</td>
+            <td>75</td>
+        </tr>
+
+        <!-- 分离过滤类 -->
+        <tr>
+            <td colspan="2" class="category-title">🧪 分离过滤类</td>
+        </tr>
+        <tr>
+            <td>漏斗</td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td>分液漏斗</td>
+            <td>156</td>
+        </tr>
+        <tr>
+            <td>冷凝管</td>
+            <td>287</td>
+        </tr>
+        <tr>
+            <td>干燥器</td>
+            <td>35</td>
+        </tr>
+        <tr>
+            <td>干燥塔</td>
+            <td>45</td>
+        </tr>
+
+        <!-- 辅助工具类 -->
+        <tr>
+            <td colspan="2" class="category-title">🔧 辅助工具类</td>
+        </tr>
+        <tr>
+            <td>玻璃棒</td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td>滴管</td>
+            <td>300</td>
+        </tr>
+        <tr>
+            <td>胶头滴管</td>
+            <td>320</td>
+        </tr>
+        <tr>
+            <td>药匙</td>
+            <td>400</td>
+        </tr>
+        <tr>
+            <td>试管夹</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            <td>试管架</td>
+            <td>160</td>
+        </tr>
+        <tr>
+            <td>石棉网</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>铁架台</td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td>研钵</td>
+            <td>55</td>
+        </tr>
+        <tr>
+            <td>表面皿</td>
+            <td>220</td>
+        </tr>
+        <tr>
+            <td>蒸发皿</td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td>坩埚</td>
+            <td>40</td>
+        </tr>
+        <tr>
+            <td>滴定管</td>
+            <td>75</td>
+        </tr>
+        <tr>
+            <td>移液管</td>
+            <td>180</td>
+        </tr>
+
+        <!-- 生物实验类 -->
+        <tr>
+            <td colspan="2" class="category-title">🔬 生物实验类</td>
+        </tr>
+        <tr>
+            <td>培养皿</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            <td>载玻片</td>
+            <td>400</td>
+        </tr>
+        <tr>
+            <td>盖玻片</td>
+            <td>380</td>
+        </tr>
+        <tr>
+            <td>显微镜</td>
+            <td>256</td>
+        </tr>
+
+        <!-- 其他设备类 -->
+        <tr>
+            <td colspan="2" class="category-title">⚙️ 其他设备类</td>
+        </tr>
+        <tr>
+            <td>磁力搅拌器</td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td>离心机</td>
+            <td>124</td>
+        </tr>
+        <tr>
+            <td>振荡器</td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td>气体发生器</td>
+            <td>30</td>
+        </tr>
+    </table>
+    <table class="qicailingqu">
+        <tr>
+            <td colspan="2">实验器材领取（指派）</td>
+        </tr>
+        <tr>
+            <td>选择篮子打包</td>
+            <td>
+                <select id="lanzi">
+                    <option value="0">请选择</option>
+                    <option value="A篮">大篮子</option>
+                    <option value="B篮">中篮子</option>
+                    <option value="C篮">小篮子</option>
+                    <option value="D篮">小盒子</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;">
+                <button class="tijiao1">确定</button>
+            </td>
+        </tr>
+    </table>
+    <table class="Alnzi">
+        <tr>
+            <td colspan="3">大篮子领取器材</td>
+        </tr>
+        <tr>
+            <td>类型</td>
+            <td>仪器</td>
+            <td>领取数量</td>
+        </tr>
+        <tr>
+            <td rowspan="5">玻璃容器类</td>
+            <td>
+                <select id="boli">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb1"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="boli2">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb11"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="boli3">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb12"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="boli4">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb13"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="boli5">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb14"></td>
+        </tr>
+        <tr>
+            <td rowspan="2">测量仪器类</td>
+            <td>
+                <select id="celyiq">
+                    <option value="0">请选择器材</option>
+                    <option value="温度计">温度计 (367)</option>
+                    <option value="pH 计">pH 计 (78)</option>
+                    <option value="电子天平">电子天平 (98)</option>
+                    <option value="电导率仪">电导率仪 (342)</option>
+                    <option value="旋光仪">旋光仪 (175)</option>
+                    <option value="紫外可见分光光度计">紫外可见分光光度计 (21)</option>
+                    <option value="红外光谱仪">红外光谱仪 (17)</option>
+                    <option value="气相色谱仪">气相色谱仪 (9)</option>
+                    <option value="液相色谱仪">液相色谱仪 (63)</option>
+                    <option value="原子吸收光谱仪">原子吸收光谱仪 (29)</option>
+                    <option value="质谱仪">质谱仪 (11)</option>
+                </select>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb2"></td>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <select id="celyiq1">
+                    <option value="0">请选择器材</option>
+                    <option value="温度计">温度计 (367)</option>
+                    <option value="pH 计">pH 计 (78)</option>
+                    <option value="电子天平">电子天平 (98)</option>
+                    <option value="电导率仪">电导率仪 (342)</option>
+                    <option value="旋光仪">旋光仪 (175)</option>
+                    <option value="紫外可见分光光度计">紫外可见分光光度计 (21)</option>
+                    <option value="红外光谱仪">红外光谱仪 (17)</option>
+                    <option value="气相色谱仪">气相色谱仪 (9)</option>
+                    <option value="液相色谱仪">液相色谱仪 (63)</option>
+                    <option value="原子吸收光谱仪">原子吸收光谱仪 (29)</option>
+                    <option value="质谱仪">质谱仪 (11)</option>
+                </select>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb21"></td>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="4">加热设备类</td>
+            <td>
+                <select id="jiarehot">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb3"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="jiarehot1">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb31"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="jiarehot2">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb32"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="jiarehot3">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb33"></td>
+        </tr>
+        <tr>
+            <td rowspan="5">分离过滤类</td>
+            <td>
+                <select id="fenliguol">
+                    <option value="0">请选择器材</option>
+                    <option value="漏斗">漏斗 (100)</option>
+                    <option value="分液漏斗">分液漏斗 (156)</option>
+                    <option value="冷凝管">冷凝管 (287)</option>
+                    <option value="干燥器">干燥器 (35)</option>
+                    <option value="干燥塔">干燥塔 (45)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb4"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fenliguol1">
+                    <option value="0">请选择器材</option>
+                    <option value="漏斗">漏斗 (100)</option>
+                    <option value="分液漏斗">分液漏斗 (156)</option>
+                    <option value="冷凝管">冷凝管 (287)</option>
+                    <option value="干燥器">干燥器 (35)</option>
+                    <option value="干燥塔">干燥塔 (45)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb41"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fenliguol2">
+                    <option value="0">请选择器材</option>
+                    <option value="漏斗">漏斗 (100)</option>
+                    <option value="分液漏斗">分液漏斗 (156)</option>
+                    <option value="冷凝管">冷凝管 (287)</option>
+                    <option value="干燥器">干燥器 (35)</option>
+                    <option value="干燥塔">干燥塔 (45)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb42"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fenliguol3">
+                    <option value="0">请选择器材</option>
+                    <option value="漏斗">漏斗 (100)</option>
+                    <option value="分液漏斗">分液漏斗 (156)</option>
+                    <option value="冷凝管">冷凝管 (287)</option>
+                    <option value="干燥器">干燥器 (35)</option>
+                    <option value="干燥塔">干燥塔 (45)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb43"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fenliguol4">
+                    <option value="0">请选择器材</option>
+                    <option value="漏斗">漏斗 (100)</option>
+                    <option value="分液漏斗">分液漏斗 (156)</option>
+                    <option value="冷凝管">冷凝管 (287)</option>
+                    <option value="干燥器">干燥器 (35)</option>
+                    <option value="干燥塔">干燥塔 (45)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb44"></td>
+        </tr>
+        <tr>
+            <td rowspan="4">辅助工具类</td>
+            <td>
+                <select id="fuzhugongju">
+                    <option value="0">请选择器材</option>
+                    <option value="玻璃棒">玻璃棒 (150)</option>
+                    <option value="滴管">滴管 (300)</option>
+                    <option value="胶头滴管">胶头滴管 (320)</option>
+                    <option value="药匙">药匙 (400)</option>
+                    <option value="试管夹">试管夹 (250)</option>
+                    <option value="试管架">试管架 (160)</option>
+                    <option value="石棉网">石棉网 (90)</option>
+                    <option value="铁架台">铁架台 (45)</option>
+                    <option value="研钵">研钵 (55)</option>
+                    <option value="表面皿">表面皿 (220)</option>
+                    <option value="蒸发皿">蒸发皿 (60)</option>
+                    <option value="坩埚">坩埚 (40)</option>
+                    <option value="滴定管">滴定管 (75)</option>
+                    <option value="移液管">移液管 (180)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb5"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fuzhugongju1">
+                    <option value="0">请选择器材</option>
+                    <option value="玻璃棒">玻璃棒 (150)</option>
+                    <option value="滴管">滴管 (300)</option>
+                    <option value="胶头滴管">胶头滴管 (320)</option>
+                    <option value="药匙">药匙 (400)</option>
+                    <option value="试管夹">试管夹 (250)</option>
+                    <option value="试管架">试管架 (160)</option>
+                    <option value="石棉网">石棉网 (90)</option>
+                    <option value="铁架台">铁架台 (45)</option>
+                    <option value="研钵">研钵 (55)</option>
+                    <option value="表面皿">表面皿 (220)</option>
+                    <option value="蒸发皿">蒸发皿 (60)</option>
+                    <option value="坩埚">坩埚 (40)</option>
+                    <option value="滴定管">滴定管 (75)</option>
+                    <option value="移液管">移液管 (180)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb51"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fuzhugongju2">
+                    <option value="0">请选择器材</option>
+                    <option value="玻璃棒">玻璃棒 (150)</option>
+                    <option value="滴管">滴管 (300)</option>
+                    <option value="胶头滴管">胶头滴管 (320)</option>
+                    <option value="药匙">药匙 (400)</option>
+                    <option value="试管夹">试管夹 (250)</option>
+                    <option value="试管架">试管架 (160)</option>
+                    <option value="石棉网">石棉网 (90)</option>
+                    <option value="铁架台">铁架台 (45)</option>
+                    <option value="研钵">研钵 (55)</option>
+                    <option value="表面皿">表面皿 (220)</option>
+                    <option value="蒸发皿">蒸发皿 (60)</option>
+                    <option value="坩埚">坩埚 (40)</option>
+                    <option value="滴定管">滴定管 (75)</option>
+                    <option value="移液管">移液管 (180)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb52"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fuzhugongju3">
+                    <option value="0">请选择器材</option>
+                    <option value="玻璃棒">玻璃棒 (150)</option>
+                    <option value="滴管">滴管 (300)</option>
+                    <option value="胶头滴管">胶头滴管 (320)</option>
+                    <option value="药匙">药匙 (400)</option>
+                    <option value="试管夹">试管夹 (250)</option>
+                    <option value="试管架">试管架 (160)</option>
+                    <option value="石棉网">石棉网 (90)</option>
+                    <option value="铁架台">铁架台 (45)</option>
+                    <option value="研钵">研钵 (55)</option>
+                    <option value="表面皿">表面皿 (220)</option>
+                    <option value="蒸发皿">蒸发皿 (60)</option>
+                    <option value="坩埚">坩埚 (40)</option>
+                    <option value="滴定管">滴定管 (75)</option>
+                    <option value="移液管">移液管 (180)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb53"></td>
+        </tr>
+        <tr>
+            <td>生物实验类</td>
+            <td>
+                <select id="shiwushiyan">
+                    <option value="0">请选择器材</option>
+                    <option value="培养皿">培养皿 (250)</option>
+                    <option value="载玻片">载玻片 (400)</option>
+                    <option value="盖玻片">盖玻片 (380)</option>
+                    <option value="显微镜">显微镜 (256)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb6"></td>
+        </tr>
+        <tr>
+            <td rowspan="2">其他设备类</td>
+            <td>
+                <select id="qitashebei">
+                    <option value="0">请选择器材</option>
+                    <option value="磁力搅拌器">磁力搅拌器 (45)</option>
+                    <option value="离心机">离心机 (124)</option>
+                    <option value="振荡器">振荡器 (50)</option>
+                    <option value="气体发生器">气体发生器 (30)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb7"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="qitashebei1">
+                    <option value="0">请选择器材</option>
+                    <option value="磁力搅拌器">磁力搅拌器 (45)</option>
+                    <option value="离心机">离心机 (124)</option>
+                    <option value="振荡器">振荡器 (50)</option>
+                    <option value="气体发生器">气体发生器 (30)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb71"></td>
+        </tr>
+        <tr>
+            <td colspan="3"><button class="tijaio2">确定领取</button></td>
+        </tr>
+    </table>
+    <table class="Blnzi">
+        <tr>
+            <td colspan="3">中篮子领取器材</td>
+        </tr>
+        <tr>
+            <td>类型</td>
+            <td>仪器</td>
+            <td>领取数量</td>
+        </tr>
+        <tr>
+            <td rowspan="3">玻璃容器类</td>
+            <td class="boliBlanzi">
+                <select>
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="Bbreaskbol1"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="boliBlanzi1">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="Bbreaskbol11"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="boliBlanzi2">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="Bbreaskbol12"></td>
+        </tr>
+        <tr>
+            <td rowspan="2">测量仪器类</td>
+            <td>
+                <select id="Blazicelyiq">
+                    <option value="0">请选择器材</option>
+                    <option value="温度计">温度计 (367)</option>
+                    <option value="pH 计">pH 计 (78)</option>
+                    <option value="电子天平">电子天平 (98)</option>
+                    <option value="电导率仪">电导率仪 (342)</option>
+                    <option value="旋光仪">旋光仪 (175)</option>
+                    <option value="紫外可见分光光度计">紫外可见分光光度计 (21)</option>
+                    <option value="红外光谱仪">红外光谱仪 (17)</option>
+                    <option value="气相色谱仪">气相色谱仪 (9)</option>
+                    <option value="液相色谱仪">液相色谱仪 (63)</option>
+                    <option value="原子吸收光谱仪">原子吸收光谱仪 (29)</option>
+                    <option value="质谱仪">质谱仪 (11)</option>
+                </select>
+            <td><input type="number" placeholder="请输入领取数量" class="Blazicelyiqnmb2"></td>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <select id="Blazicelyiq1">
+                    <option value="0">请选择器材</option>
+                    <option value="温度计">温度计 (367)</option>
+                    <option value="pH 计">pH 计 (78)</option>
+                    <option value="电子天平">电子天平 (98)</option>
+                    <option value="电导率仪">电导率仪 (342)</option>
+                    <option value="旋光仪">旋光仪 (175)</option>
+                    <option value="紫外可见分光光度计">紫外可见分光光度计 (21)</option>
+                    <option value="红外光谱仪">红外光谱仪 (17)</option>
+                    <option value="气相色谱仪">气相色谱仪 (9)</option>
+                    <option value="液相色谱仪">液相色谱仪 (63)</option>
+                    <option value="原子吸收光谱仪">原子吸收光谱仪 (29)</option>
+                    <option value="质谱仪">质谱仪 (11)</option>
+                </select>
+            <td><input type="number" placeholder="请输入领取数量" class="Blazicelyiqnmb21"></td>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="3">加热设备类</td>
+            <td>
+                <select id="jiarehot_b1">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b6"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="jiarehot_b2">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b7"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="jiarehot_b3">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b71"></td>
+        </tr>
+        <tr>
+            <td rowspan="2">分离过滤类</td>
+            <td>
+                <select id="fenliguol_b1">
+                    <option value="0">请选择器材</option>
+                    <option value="漏斗">漏斗 (100)</option>
+                    <option value="分液漏斗">分液漏斗 (156)</option>
+                    <option value="冷凝管">冷凝管 (287)</option>
+                    <option value="干燥器">干燥器 (35)</option>
+                    <option value="干燥塔">干燥塔 (45)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b8"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fenliguol_b2">
+                    <option value="0">请选择器材</option>
+                    <option value="漏斗">漏斗 (100)</option>
+                    <option value="分液漏斗">分液漏斗 (156)</option>
+                    <option value="冷凝管">冷凝管 (287)</option>
+                    <option value="干燥器">干燥器 (35)</option>
+                    <option value="干燥塔">干燥塔 (45)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b9"></td>
+        </tr>
+        <tr>
+            <td rowspan="2">辅助工具类</td>
+            <td>
+                <select id="fuzhugongju_b1">
+                    <option value="0">请选择器材</option>
+                    <option value="玻璃棒">玻璃棒 (150)</option>
+                    <option value="滴管">滴管 (300)</option>
+                    <option value="胶头滴管">胶头滴管 (320)</option>
+                    <option value="药匙">药匙 (400)</option>
+                    <option value="试管夹">试管夹 (250)</option>
+                    <option value="试管架">试管架 (160)</option>
+                    <option value="石棉网">石棉网 (90)</option>
+                    <option value="铁架台">铁架台 (45)</option>
+                    <option value="研钵">研钵 (55)</option>
+                    <option value="表面皿">表面皿 (220)</option>
+                    <option value="蒸发皿">蒸发皿 (60)</option>
+                    <option value="坩埚">坩埚 (40)</option>
+                    <option value="滴定管">滴定管 (75)</option>
+                    <option value="移液管">移液管 (180)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b11"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="fuzhugongju_b2">
+                    <option value="0">请选择器材</option>
+                    <option value="玻璃棒">玻璃棒 (150)</option>
+                    <option value="滴管">滴管 (300)</option>
+                    <option value="胶头滴管">胶头滴管 (320)</option>
+                    <option value="药匙">药匙 (400)</option>
+                    <option value="试管夹">试管夹 (250)</option>
+                    <option value="试管架">试管架 (160)</option>
+                    <option value="石棉网">石棉网 (90)</option>
+                    <option value="铁架台">铁架台 (45)</option>
+                    <option value="研钵">研钵 (55)</option>
+                    <option value="表面皿">表面皿 (220)</option>
+                    <option value="蒸发皿">蒸发皿 (60)</option>
+                    <option value="坩埚">坩埚 (40)</option>
+                    <option value="滴定管">滴定管 (75)</option>
+                    <option value="移液管">移液管 (180)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b12"></td>
+        </tr>
+        <tr>
+            <td>生物实验类</td>
+            <td>
+                <select id="shiwushiyan_b">
+                    <option value="0">请选择器材</option>
+                    <option value="培养皿">培养皿 (250)</option>
+                    <option value="载玻片">载玻片 (400)</option>
+                    <option value="盖玻片">盖玻片 (380)</option>
+                    <option value="显微镜">显微镜 (256)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b13"></td>
+        </tr>
+        <tr>
+            <td>其他设备类</td>
+            <td>
+                <select id="qitashebei_b">
+                    <option value="0">请选择器材</option>
+                    <option value="磁力搅拌器">磁力搅拌器 (45)</option>
+                    <option value="离心机">离心机 (124)</option>
+                    <option value="振荡器">振荡器 (50)</option>
+                    <option value="气体发生器">气体发生器 (30)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_b14"></td>
+        </tr>
+        <tr>
+            <td colspan="3"><button class="tijiao3">确定领取</button></td>
+        </tr>
+    </table>
+    <table class="Clnzi">
+        <tr>
+            <td colspan="3">小篮子领取器材</td>
+        </tr>
+        <tr>
+            <td>类型</td>
+            <td>仪器</td>
+            <td>领取数量</td>
+        </tr>
+        <tr>
+            <td rowspan="2">玻璃容器类</td>
+            <td>
+                <select id="boli_c1">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_c1"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="boli_c2">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_c2"></td>
+        </tr>
+        <tr>
+            <td>测量仪器类</td>
+            <td>
+                <select id="celyiq_c">
+                    <option value="0">请选择器材</option>
+                    <option value="温度计">温度计 (367)</option>
+                    <option value="pH 计">pH 计 (78)</option>
+                    <option value="电子天平">电子天平 (98)</option>
+                    <option value="电导率仪">电导率仪 (342)</option>
+                    <option value="旋光仪">旋光仪 (175)</option>
+                    <option value="紫外可见分光光度计">紫外可见分光光度计 (21)</option>
+                    <option value="红外光谱仪">红外光谱仪 (17)</option>
+                    <option value="气相色谱仪">气相色谱仪 (9)</option>
+                    <option value="液相色谱仪">液相色谱仪 (63)</option>
+                    <option value="原子吸收光谱仪">原子吸收光谱仪 (29)</option>
+                    <option value="质谱仪">质谱仪 (11)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_c3"></td>
+        </tr>
+        <tr>
+            <td rowspan="2">加热设备类</td>
+            <td>
+                <select id="jiarehot_c">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_c4"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="jiarehot_c1">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_c41"></td>
+        </tr>
+        <tr>
+            <td>分离过滤类</td>
+            <td>
+                <select id="fenliguol_c">
+                    <option value="0">请选择器材</option>
+                    <option value="玻璃棒">玻璃棒 (150)</option>
+                    <option value="滴管">滴管 (300)</option>
+                    <option value="胶头滴管">胶头滴管 (320)</option>
+                    <option value="药匙">药匙 (400)</option>
+                    <option value="试管夹">试管夹 (250)</option>
+                    <option value="试管架">试管架 (160)</option>
+                    <option value="石棉网">石棉网 (90)</option>
+                    <option value="铁架台">铁架台 (45)</option>
+                    <option value="研钵">研钵 (55)</option>
+                    <option value="表面皿">表面皿 (220)</option>
+                    <option value="蒸发皿">蒸发皿 (60)</option>
+                    <option value="坩埚">坩埚 (40)</option>
+                    <option value="滴定管">滴定管 (75)</option>
+                    <option value="移液管">移液管 (180)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_c5"></td>
+        </tr>
+        <tr>
+            <td>辅助工具类</td>
+            <td>
+                <select id="fuzhugongju_c">
+                    <option value="0">请选择器材</option>
+                    <option value="磁力搅拌器">磁力搅拌器 (45)</option>
+                    <option value="离心机">离心机 (124)</option>
+                    <option value="振荡器">振荡器 (50)</option>
+                    <option value="气体发生器">气体发生器 (30)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_c6"></td>
+        </tr>
+        <tr>
+            <td colspan="3"><button class="tijaio2_c">确定领取</button></td>
+        </tr>
+    </table>
+    <table class="smallbox">
+        <tr>
+            <td colspan="3">小篮子领取器材</td>
+        </tr>
+        <tr>
+            <td>类型</td>
+            <td>仪器</td>
+            <td>领取数量</td>
+        </tr>
+        <tr>
+            <td rowspan="2"">玻璃容器类</td>
+            <td>
+                <select id="boli_small">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_small"></td>
+        </tr>
+        <tr>
+            <td>
+                <select id="boli_small1">
+                    <option value="0">请选择器材</option>
+                    <option value="锥形瓶">锥形瓶 (150)</option>
+                    <option value="试管">试管 (280)</option>
+                    <option value="烧杯">烧杯 (200)</option>
+                    <option value="量筒">量筒 (120)</option>
+                    <option value="容量瓶">容量瓶 (95)</option>
+                    <option value="蒸馏烧瓶">蒸馏烧瓶 (412)</option>
+                    <option value="圆底烧瓶">圆底烧瓶 (203)</option>
+                    <option value="平底烧瓶">平底烧瓶 (89)</option>
+                    <option value="广口瓶">广口瓶 (130)</option>
+                    <option value="细口瓶">细口瓶 (145)</option>
+                    <option value="集气瓶">集气瓶 (110)</option>
+                    <option value="称量瓶">称量瓶 (90)</option>
+                    <option value="洗瓶">洗瓶 (120)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_small01"></td>
+        </tr>
+        <tr>
+            <td>测量仪器类</td>
+            <td>
+                <select id="celyiq_small">
+                    <option value="0">请选择器材</option>
+                    <option value="温度计">温度计 (367)</option>
+                    <option value="pH 计">pH 计 (78)</option>
+                    <option value="电子天平">电子天平 (98)</option>
+                    <option value="电导率仪">电导率仪 (342)</option>
+                    <option value="旋光仪">旋光仪 (175)</option>
+                    <option value="紫外可见分光光度计">紫外可见分光光度计 (21)</option>
+                    <option value="红外光谱仪">红外光谱仪 (17)</option>
+                    <option value="气相色谱仪">气相色谱仪 (9)</option>
+                    <option value="液相色谱仪">液相色谱仪 (63)</option>
+                    <option value="原子吸收光谱仪">原子吸收光谱仪 (29)</option>
+                    <option value="质谱仪">质谱仪 (11)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_small1"></td>
+        </tr>
+        <tr>
+            <td>加热设备类</td>
+            <td>
+                <select id="jiarehot_small">
+                    <option value="0">请选择器材</option>
+                    <option value="酒精灯">酒精灯 (80)</option>
+                    <option value="烘箱">烘箱 (33)</option>
+                    <option value="水浴锅">水浴锅 (60)</option>
+                    <option value="电热板">电热板 (75)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_small2"></td>
+        </tr>
+        <tr>
+            <td>分离过滤类</td>
+            <td>
+                <select id="fenliguol_small">
+                    <option value="0">请选择器材</option>
+                    <option value="玻璃棒">玻璃棒 (150)</option>
+                    <option value="滴管">滴管 (300)</option>
+                    <option value="胶头滴管">胶头滴管 (320)</option>
+                    <option value="药匙">药匙 (400)</option>
+                    <option value="试管夹">试管夹 (250)</option>
+                    <option value="试管架">试管架 (160)</option>
+                    <option value="石棉网">石棉网 (90)</option>
+                    <option value="铁架台">铁架台 (45)</option>
+                    <option value="研钵">研钵 (55)</option>
+                    <option value="表面皿">表面皿 (220)</option>
+                    <option value="蒸发皿">蒸发皿 (60)</option>
+                    <option value="坩埚">坩埚 (40)</option>
+                    <option value="滴定管">滴定管 (75)</option>
+                    <option value="移液管">移液管 (180)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_small4"></td>
+        </tr>
+        <tr>
+            <td>辅助工具类</td>
+            <td>
+                <select id="fuzhugongju_small">
+                    <option value="0">请选择器材</option>
+                    <option value="磁力搅拌器">磁力搅拌器 (45)</option>
+                    <option value="离心机">离心机 (124)</option>
+                    <option value="振荡器">振荡器 (50)</option>
+                    <option value="气体发生器">气体发生器 (30)</option>
+                </select>
+            </td>
+            <td><input type="number" placeholder="请输入领取数量" class="nmb_small5"></td>
+        </tr>
+        <tr>
+            <td colspan="3"><button class="smalltijiao">确定领取</button></td>
+        </tr>
+    </table>
+    <div id="shows12"></div>
+    <script src="./cssandjs/qicaiguanoli.js"></script>
+</body>
+</html>
